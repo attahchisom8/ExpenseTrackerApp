@@ -54,7 +54,7 @@ This project taught me that a truly senior-level app requires more than just "wo
 
 1.  **Clone the repository:**
     ```bash
-    git clone [https://github.com/attahchisom8/ExpenseTrackerApp.git](https://github.com/attahchisom8/ExpenseTrackerApp.git)
+    git clone https://github.com/attahchisom8/ExpenseTrackerApp.git
     ```
 2.  **Navigate to the project folder:**
     ```bash
