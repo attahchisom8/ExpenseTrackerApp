@@ -59,6 +59,7 @@ This project taught me that a truly senior-level app requires more than just "wo
 2.  **Navigate to the project folder:**
     ```bash
     cd ExpenseTrackerApp
+    ```
 
-	3. **L**aunch the app:**
+3. **L**aunch the app:**
     Open index.html in your favorite browser or use a Live Server extension.
