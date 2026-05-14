@@ -435,6 +435,10 @@ tr button {
     right: 0;
 }
 
+.tutorial-panel em {
+    color: #dd7722;
+}
+
 /* Desktop version */
 @media (min-width: 768px) {
 
