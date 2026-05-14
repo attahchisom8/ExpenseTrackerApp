@@ -390,7 +390,7 @@ tr button {
 
 .tutorial-panel {
     width: 70vw;
-    min-height: 80vh;
+    max-height: 80vh;
     position: fixed;
     top: 50px;
     right: 0;
@@ -401,6 +401,7 @@ tr button {
     visibility: hidden;
     transform: translateX(100%);
     border: 1px solid #dd5578;
+    overflow-y: scroll;
     transition: all 0.4s ease-out;
 }
 
@@ -440,6 +441,7 @@ tr button {
 }
 
 /* Desktop version */
+
 @media (min-width: 768px) {
 
     .nav ul {
@@ -476,9 +478,16 @@ tr button {
 
     .tutorial-panel {
         width: 50%;
+        max-height: 90vh;
         display: flex;
         flex-direction: column;
         gap: 50px;
+        pointer-events: auto;
+        overscroll-behavior: contain;
+    }
+
+    .tutorial-panel:hover {
+        transform: scale(1.01);
     }
 
 }
