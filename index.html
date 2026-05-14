@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=Edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Expense Tracker</title>
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="style.css">
+  <script src="chart.min.js"></script>
+</head>
+
+<body>
+  <nav class="nav">
+    <div class="tabs">
+      <ul class="main-tab">
+        <li>sort by ...</li>
+        <li data-val="date-sort">By Date</li>
+        <li>Name</li>
+        <li>Default</li>
+      </ul>
+      <ul class="sub-tab">
+        <li>Week</li>
+        <li>Month</li>
+        <li>Year</li>
+        <li>Cancel</li>
+      </ul>
+      <ul class="weekly-tab">
+        <li>This week</li>
+        <li>A week ago</li>
+        <li>2 weeks ago</li>
+        <li>3 weeks ago</li>
+        <li>Cancel</li>
+      </ul>
+      <ul class="monthly-tab">
+        <li>1</li>
+        <li>2</li>
+        <li>3</li>
+        <li>4</li>
+        <li>5</li>
+        <li>6</li>
+        <li>7</li>
+        <li>8</li>
+        <li>9</li>
+        <li>10</li>
+        <li>11</li>
+        <li>12</li>
+        <li>Cancel</li>
+      </ul>
+    </div>
+    <div class="toggle-menu">
+      <span class="bar"></span>
+      <span class="bar"></span>
+      <span class="bar"></span>
+    </div>
+    <span id="curr-view">Default view</span>
+    <span class="tut">Tutorial</span>
+  </nav>
+  <h1>Expense Tracker</h1>
+  <div class="tutorial-panel">
+    <button id="close-panel-btn">X</button>
+  <h2>Welcome to Mastermose Tech</h2>
+  
+  <p><strong>1. Log Your Spending:</strong><br> Use the form at the top to enter your expense name, category, and price. Click "Add" to save it.</p>
+  
+  <p><strong>2. Change Your View:</strong><br> Use the tabs to switch between your spending for this week, the last 3 weeks, or your entire history.</p>
+  
+  <p><strong>3. Watch the Charts:</strong><br> Your spending habits are shown in the graphs. If a category turns red, it means you've spent 3x more than your usual average there!</p>
+  
+  <p><strong>4. Edit or Delete:</strong><br> Use the icons next to each expense in the table to fix mistakes or remove old items.</p>
+  </div>
+  <input
+    type="text"
+    id="expense-name"
+    list="categories"
+    placeholder="Expense name"
+    aria-label="expense-name"
+    />
+    <datalist id="categories">
+      <option value="Transportation">
+      <option value="Food" />
+      <option value="Entertainment" />
+      <option value="Education" />
+      <option value="Funding" />
+      <option value="Grosaries" />
+      <option value="Accesory purchases" />
+      <option value="Bills" />
+      <option value="Housing" />
+      <option value="Others" />
+    </datalist>
+    <input
+      type="number"
+      id="amount"
+      placeholder="amount"
+      aria-label="amount"
+    />
+    <input
+      type="date"
+      id="expense-date"
+      arial-label="date"
+      placeholder="Date: Optional"
+    />
+    <button id="add-expense">Add Expense</button>
+    <br>
+    <h2>Expenses</h2>
+    <table id="expense-table" class="responsive-table">
+      <thead class="table-header">
+        <tr>
+        <th id="th-category">category</th>
+        <th id="th-amount">Amount</th>
+        <th id="th-percentage">Percent</th>
+        <th id="th-date">Date</th>
+        <th class="edit-th">
+          <span class="edit-label">Edit</span>
+          <span class="edit-toggle">▶</span>
+        </th>
+        <th id="delete-buttons">Remove</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+    <h3>Total: $<span id="total">0</span></h3>
+    <section id="charts-section">
+      <div class="chart-container composite-bar">
+        <canvas id="expense-chart"></canvas>
+      </div>
+      <div class="chart-container pie-chart">
+        <canvas id="expense-pie-chart"></canvas>
+      </div>
+      <div class="space-at-end"></div>
+    </section>
+  <script type="module" src="main.js"></script>
+</body>
+</html>
